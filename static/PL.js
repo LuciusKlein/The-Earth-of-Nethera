@@ -540,6 +540,7 @@ function perfil() {
             let change = document.getElementById("clss")
 
             change.textContent = "Arcanista"
+            change.value = "a"
             destroy.remove()
         }
 
@@ -1036,7 +1037,22 @@ function createRelAli() {
 
 
 
+function changeHP() {
+    if (document.getElementById("clss")) {
 
+        let classe = document.getElementById("clss")
+        let vig = document.getElementById("vig")
+        let pro = document.getElementById("P/RO")
+        let hp = document.getElementById("hp")
+
+        const proval = parseInt(pro.textContent, 10) -1
+        const vigval = parseInt(vig.value, 10) 
+
+        if (classe.textContent === "Classe") {
+            hp.value = ((2 + vigval) * proval) + 8 + vigval
+        } 
+    }
+}
 
 
 

@@ -40,7 +40,7 @@
 
         <input type="text" class="texts" id="pre" style="margin-top: 470px; margin-left: 115px; width: 10px; font-size: 30px; width: 40px; height: 25px; border-bottom: none; font-weight: bolder;" value="1" onchange="changeDT()"> 
 
-        <input type="text" class="texts" id="vig" style="margin-top: 480px; margin-left: 300px; width: 10px; font-size: 30px; width: 40px; height: 25px; border-bottom: none; font-weight: bolder;" value="1" maxlength="1"> 
+        <input type="text" class="texts" id="vig" style="margin-top: 480px; margin-left: 300px; width: 10px; font-size: 30px; width: 40px; height: 25px; border-bottom: none; font-weight: bolder;" value="1" onchange="changeHP()"> 
 
         
 
@@ -50,6 +50,8 @@
         <h2 id="defense" style="color: white; position: absolute; margin-top: 410px; margin-left: 480px; width: 30px;">11</h2>
 
         <h2 id="defense" style="color: white; position: absolute; margin-top: 290px; margin-left: 460px; width: 30px;">9m/6q</h2>
+
+        <input type="text" class="texts" value = "9" id="hp" style="margin-top: 170px; margin-left: 452px; width: 100px;  border: none; text-align: center;">
 
 
 
@@ -63,7 +65,9 @@
 
         <input type="text" class="texts" style="margin-top: 830px; margin-left: 440px;">
 
-        <input type="number" id="level" style="position: absolute; margin-top: 660px; margin-left: 75px; width: 30px;" max="20" min="1" value="1" onchange="changePro()">
+        <input type="number" id="level" style="position: absolute; margin-top: 660px; margin-left: 75px; width: 30px;" max="20" min="1" value="1" onchange="changePro(); changeHP()">
+
+        
         
         <input type="number" id="xp" style="position: absolute; margin-top: 735px; margin-left: 55px; width: 30px;" max="20" min="0" value="0">
 
