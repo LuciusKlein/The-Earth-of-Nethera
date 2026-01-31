@@ -1,0 +1,78 @@
+Origens
+    Pericias treinadas
+    habilidade
+
+Raças
+    bônus
+    traços
+
+Classes 
+    habilidades gerais
+    habilidades de classe especifica
+    Poderes de níveis de cada classe
+    Características
+    Progressão de classe
+
+Equipamento
+    Status e Patente
+    Sobrecarga de Arsenal
+    Capacidade de Carga e Sobrecarga
+    Armas e níveis 
+    Armas de Rank
+    Modificação 
+    Como Modificar armas
+    Itens Mágicos
+
+Magia 
+    Elementos
+    Afinidade com elemento
+    sinergia entre elementos
+    Sintonizar
+    Capacidade mágica
+    Progressão Mágica
+    Condição de insanidade
+    Rituais e Magias
+    Julgamento do Eclipse
+    Maldição e Encanto
+    Custo da Maldição e Encanto
+
+Figuras e Heróis
+
+Preços e dinheiro
+
+Raças, bônus e poderes
+    Anão +2 sobrevivencia ou fortitude
+            Rápido e baixo, 9desl, +1 AGI, FOR max 3        
+            Robusto e baixo, 6desl, +1 pv por lv.    
+    Humano +2 sobrevivencia ou vontade        
+        Versatilidade, +2 pericias treinadas e 1 pericia perita        
+        Adrenalina, ao ser derrubado, uma vez por combate se não revivido nas proximas 2 rodadas se auto revive. turnos até a morte são reduzidos para 2.     
+    Orc +2 luta ou intimidação        
+        Casca grossa, +10 em intimidação, -5 diplomacia        
+        Máquina de guerra, ataque extra, se o ataque anterior foi um crítico, apenas um ataque extra.     
+    Elfo +2 sobrevivencia ou arcanismo        
+        Inocência, dormir recupera mana em dobro, +5 diplomacia, -5 em intuição e mais 2 em DT para resistir a testes de vontade        
+        Sabedoria Élfica, +1 INT, +3 perícias    
+    Minotauro +2 atletismo ou fortitude        
+        Carga pesada, cargas tem sempre peso 1, exceto 5 que é 2. E 10 é 5 e assim por diante.        
+        Investida derradeira, não sofre penalidade de defesa e atropelar aumenta em 5 na DT.    
+    Draconiano +2 arcanismo ou atualidades        
+        Estilo komodo, +2 luta, +5 em manobras de combate        
+        Estilo naja, +2 reflexo, +2 def    
+    Khajiit +2 acrobacia ou furtividade        
+        Pata de gato, desl normal furtivo, +2 furtividade        
+        criminoso, +5 crime, não precisa de kit para fazer teste    
+    Tortuga +2 fortitude ou vontade        
+        tanque lento, +5 defesa, -3desl        
+        mordida forte, +1 multiplicador, -5 acerto     
+    Argoniano +2 furtividade ou percepção        
+        aquático, considerado aquático, +1 dado debaixo d'água        
+        terrestre, +2d6 corte em mãos e camuflagem total é 75% erro e camuflagem parcial é 50%    
+    Meio gigante +2 atletismo ou luta         
+        Alvo grande, ao ganhar qualquer fonte de pv máximo, ganha metade extra. em compensação você é considerado grande e tem 6desl.        
+        Espirito de montanha, não pode ser abalado/esmorecido ou empurrado/derrubado, uma montanha viva.     
+    Suraggel +2 intimidação ou diplomacia        
+        Aura indomável, seres ao redor sofrem ou +5 em def ou dano        
+        Sangue divino, cura acelerada 2, -10 em fortitude.     
+    Goblin +2 sobrevivencia ou crime        
+        Pickpocket, +5 em testes de ocultar e para perceber crime, + 5 em dt para detectar seu roubo.

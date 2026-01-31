@@ -1,0 +1,340 @@
+vamo lá:
+
+////////////////////////////DMDMDMDMDMDMDMDMDMDM///////////////////
+
+
+
+Rank de armas
+
+    Arco: 1d6 20/x3 médio 2 
+    D - + 2 ao mirar ataque e dano
+    C - 2d6
+    B - 2d8+2 ao mirar
+    A - 2d10+2 20/x3
+    S - +5, -2 marg, +1 multiplicador ao mirar
+
+    Espada 1d8/1d10 19/x2 1,5m 2
+
+    D - -1 marg
+    C - +2 acerto
+    B - +3 desl 
+    A - +5 acerto
+    S - ataque extra
+
+    Clava 3d4 20/x2 1,5m 2
+
+    D - 3d6
+    C - 3d8 +1 multiplicador
+    B - -FOR marg
+    A - +10RD
+    S - 3d10
+
+    Adaga 1d4 20/x3 1,5m 1
+
+    D - +2 multiplicador
+    C - +5 furtividade
+    B - +5 ataque quando furtivo
+    A - +2 ataques se acertar desprevinido
+    S - +2 multiplicador
+
+    Bastão 1d6/1d8 20/x2 1,5m 1
+
+    D - +2 def
+    C - +5 manobra de luta
+    B - 1d8/1d10
+    A - pode atacar até 3 seres desde que estejam em 3m de distancia do monge
+    S - +5 Reflexo, acrobacia, vontade e atletismo
+
+    Martelo 1d6 20/x2 1,5m 1
+
+    D - +2 sobrevivencia +2 dano
+    C - +5 sobrevivencia +5 dano
+    B - +10 sobrevivencia +5 ciencia
+    A - +15 sobrevivencia +10 ciencia
+    S - pode aprimorar equipamentos e reparar armas durante cenas quaisquer
+
+    Foice/Gadanho 3d4 20/x4 1,5m 2
+
+    D - +1d4
+    C - +2d4
+    B - -2 marg
+    A - a cada 5 de dano recupera 1 pv
+    S - a cada 5 de dano recupera 1 de mana
+
+    Cajado 1d6 20/x2 1,5m 2
+
+    D - +2 DT e arcanismo
+    C - +1d6 dano por circulo
+    B - +5 DT e arcanismo
+    A - +1d8 por circulo
+    S - +10 DT e arcanismo
+
+    Lança 1d6 20/x2 curto 2 
+
+    D - alcance médio
+    C - 1d8
+    B - 1d10
+    A - espanta animais vorazes
+    S - critico contra natureza voraz 
+
+Sistema de magias
+
+    Rituais e magias   
+
+    Progressão mágica
+
+        você pode conjurar qualquer magia ou ritual, porém caso conjure um ritual que não tenha vinculo com o elemento ou acesso ao circulo levará dano 
+        1 circulo 2d6+2
+        2 circulo 2d8+2
+        3 circulo 2d10+5
+        4 circulo 2d12+5
+
+        Você pode escolher todos os elementos desde que tenha os pontos necessarios de magia para aprender a magia ou elemento e seus devidos requisitos e máximos.
+
+        elemento primordial: 5 pontos
+        elemento mesclado: 12 pontos
+        elemento aprimorado: 10 pontos
+
+        1 circulo 2 pontos
+        2 circulo 4 pontos
+        3 circulo 6 pontos
+        4 circulo 8 pontos
+
+        Guerreiro 2 pontos por lv. máximo de 5 primoridiais, 3 mesclados, 1 aprimorado
+        Sábio 4 pontos por lv. máximo de 7 primordiais, 5 mesclados, 1 aprimorado
+        Arcanista 8 pontos por lv. a magia é o seu reino. 
+
+
+    Elementos e sinergia
+
+            A representação da Força e Coragem
+            Fogo +2 acerto                                          
+            .
+            Éter +2 em testes de intelecto                          
+            .
+            Água +2 marg submerso                                   
+            .
+            Escuridão +2 em pericias ilícitas                       
+            .
+            Ar +3 desl                                              
+            .
+            Terra +2 def                                            
+            .
+            Sagrado +2 em pericias boas                             
+            .
+            Vida +1d10 em testes de medicina                        
+            .
+            Raio +1d6 em testes de agilidade                        
+            . 
+            Gelo +1d6 em testes de agilidade                        
+            . +1d6 dano de fogo ou água
+            Cristal +2 def                                          
+            . +1d5 dano de gelo 
+            Ferro +2 def                                            
+            . +1d6 dano de magma ou fogo
+            Psíquico +5 em intuição                                 
+            . +1d6 dano de tempo ou escuridão
+            Magma +1d10 dano                                        
+            . +1d6 dano de gelo ou água
+            Sangue +1d10 dano                                       
+            . +1d6 dano de magia
+            Veneno +10 em testes de resistencia a veneno            
+            . +1d6 dano de sangue ou vida
+            Tempo +1d10 RD                                          
+            . +1d6 dano de éter ou raio
+            Natureza +1d10 em testes de sobrevivencia               
+            . +1d6 dano de fogo 
+
+classes e bônus
+
+    
+
+Classes, trilhas, poderes e bônus
+
+    Arqueiro 
+        lv2  - Olhos de águia 2PE / você foca um ponto especifico, podendo causar uma pequena lesão, você ganha +1 no multiplicador de critico porém perde -2 de defesa na proxima rodada                            
+        lv8  - Bifocal 4PE / você faz dois ataques em alvos diferentes, e perde -1d20 no ataque 
+        lv13 - Flecha Reta 4PE / a flecha atravessa o alvo causando sangramento por 1d4 rodadas
+        lv20 - Tiro certo / ao mirar pode gastar 6PE para acertar instantaneamente o alvo.
+
+    Guerreiro 
+        lv2  - Técnica letal / +2 na margem de ameaça                            
+        lv8  - Revidar 
+        lv13 - Força Opressora
+        lv20 - Potência Máxima
+        
+    Bárbaro (Muro ambulante(VIG 3))
+        lv2  - Muro ambulante 4PE / você não pode se mover porém recebe 10RD a todos ataques físicos.                     
+        lv8  - Frenesi / +5 no acerto e no dano, se estiver na metade de seus PV máximos é 10.
+        lv13 - Técnica Sublime
+        lv20 - Esmagar e Destruir / para cada 5 de dano realizado você causa 1 de dano para inimigos em volta por uma onda de choque.
+
+    Ladino (investida furtiva(furtividade 10.))
+        Passos quietos 2PE / em cenas de furtividade, você faz um teste que caso passe recebe +5 na próxima rodada, se não ganha +1 de visibilidade.
+        investida furtiva 2PE / caso esteja furtivo, você faz uma investida de até 18 metros sem ser detectado e o ataca, e não é detectado.
+
+    Monge (corpo de aço(VIG 3))
+        Ataque ágil 2PE / ao atacar pode atacar novamente com seus dois punhos ou pernas
+        Corpo de aço 4PE / uma vez por combate pode fazer um teste de fortitude contra o de ataque, caso passe o dano é reduzido pela metade
+
+    Artesão
+        Mente criativa 2PE / você resolve problemas com intelecto, intuição, caso passe, cria algo útil para a situação atual.
+        Improvisação 2PE / armas improvisadas se tornam algo útil, dando 1d8+2 de dano porém com -2d20 no ataque.
+
+    Feiticeiro
+        Esforço espiritual 4PE / você rola novamente um ritual que tenha falho.
+        Conjuração avançada 1-8MANA / você gasta mana para aumentar a dt de um ritual qualquer
+
+    Necromante
+        Sugar Vitalidade / qualquer ser morto em volta te dá +5 até a próxima cena
+        Toque dos mortos / em testes de intimidação tocar a pessoa te dá +5.
+
+    Druída
+        Terreno Benéfico / o druida ganha +5 em testes em terrenos dificeis.
+        Investigação sensorial 2PE / o druida investiga o local por pistas adicionais e não se perde. 
+
+
+
+
+
+Raças, bônus e poderes
+
+    Anão +2 sobrevivencia ou fortitude
+
+        Rápido e baixo, 9desl, +1 AGI, FOR max 3
+        Robusto e baixo, 6desl, +1 pv por lv.
+
+    Humano +2 sobrevivencia ou vontade
+
+        Versatilidade, +2 pericias treinadas e 1 pericia perita
+        Adrenalina, ao ser derrubado, uma vez por combate se não revivido nas proximas 2 rodadas se auto revive. turnos até a morte são reduzidos para 2. 
+
+    Orc +2 luta ou intimidação
+
+        Casca grossa, +10 em intimidação, -5 diplomacia
+        Máquina de guerra, ataque extra, se o ataque anterior foi um crítico, apenas um ataque extra. 
+
+    Elfo +2 sobrevivencia ou arcanismo
+
+        Inocência, dormir recupera mana em dobro, +5 diplomacia, -5 em intuição e mais 2 em DT para resistir a testes de vontade
+        Sabedoria Élfica, +1 INT, +3 perícias
+
+    Minotauro +2 atletismo ou fortitude
+
+        Carga pesada, cargas tem sempre peso 1, exceto 5 que é 2. E 10 é 5 e assim por diante.
+        Investida derradeira, não sofre penalidade de defesa e atropelar aumenta em 5 na DT.
+
+    Draconiano +2 arcanismo ou atualidades
+
+        Estilo komodo, +2 luta, +5 em manobras de combate
+        Estilo naja, +2 reflexo, +2 def
+
+    Khajiit +2 acrobacia ou furtividade
+
+        Pata de gato, desl normal furtivo, +2 furtividade
+        criminoso, +5 crime, não precisa de kit para fazer teste
+
+    Tortuga +2 fortitude ou vontade
+
+        tanque lento, +5 defesa, -3desl
+        mordida forte, +1 multiplicador, -5 acerto 
+
+    Argoniano +2 furtividade ou percepção
+
+        aquático, considerado aquático, +1 dado debaixo d'água
+        terrestre, +2d6 corte em mãos e camuflagem total é 75% erro e camuflagem parcial é 50%
+
+    Meio gigante +2 atletismo ou luta 
+
+        Alvo grande, ao ganhar qualquer fonte de pv máximo, ganha metade extra. em compensação você é considerado grande e tem 6desl.
+        Espirito de montanha, não pode ser abalado/esmorecido ou empurrado/derrubado, uma montanha viva. 
+
+
+    Suraggel +2 intimidação ou diplomacia
+
+        Aura indomável, seres ao redor sofrem ou +5 em def ou dano
+        sangue divino, cura acelerada 2, -10 em fortitude. 
+
+    Goblin +2 sobrevivencia ou crime
+
+        Pickpocket, +5 em testes de ocultar e para perceber crime, + 5 em dt para detectar seu roubo.
+        Dons de pegadinha, +5 em armadilhas e testes de criação.
+
+
+escudo do mestre
+
+sistema de recompensas de báus, missões e eventos
+
+    Baú e corpos
+
+        Baús: Tem diferentes recompensas, depende de sua raridade e sorte.
+
+            Báu comum 1d100 e 1d4:
+                0-30   - Nada 
+                31-60  - Recurso
+                61-85  - Equipamento CAT 0
+                86-92  - Equipamento/armamento CAT I+
+                93-99  - Equipamento mágico CAT III
+                100    - Equipamento único ou especial CAT IV+
+
+                1d4 par = 5d12
+            Báus raros não podem ser nada.
+
+
+
+
+
+
+
+
+
+
+
+
+sistema de poção e ingrediente
+
+sistema de acampamento
+
+sistema de ameaça
+
+sistema de categoria e patente/liga
+
+dinheiro e xp
+
+bosses e inimigos
+
+dano
+
+karma
+
+monstros e inimigos
+
+runas e linguas
+
+armas de classe, lendarias e heroicas
+
+armas e easter eggs
+
+mimico?
+
+vd
+
+afinidade com elemento, consequencias e bonus
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

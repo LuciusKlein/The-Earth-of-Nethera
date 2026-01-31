@@ -1,0 +1,110 @@
+body {
+    background: gray;
+}
+
+a {
+    text-decoration: none;
+    margin-left: 7px;
+    color: white;
+}
+
+a:hover {
+    color: purple;
+}
+
+button {
+    color: white;
+    border: none;
+    background-color: gray;
+}
+
+button:hover {
+    color: rgb(87, 2, 87)
+}
+
+#ArmaClasseAbout {
+    white-space: pre-line;
+}
+
+#ArmaClasse {
+    overflow: auto;
+}
+
+
+#closeArmaClasse:hover {
+    cursor: pointer;
+}
+
+#SistMagiaAbout {
+    white-space: pre-line;
+}
+
+#SistMagia_div {
+    overflow: auto;
+}
+
+
+#closeSistMagia:hover {
+    cursor: pointer;
+}
+
+#choice1 #choice2 #choice3 {
+    color: white;
+    border: none;
+    background-color: gray;
+}
+
+#choice1 #choice2 #choice3 {
+    color: rgb(87, 2, 87)
+}
+
+#SMPrgsMg_buttonC:hover {
+    cursor: pointer;
+}
+
+#SMPrgsMg_h3 {
+    white-space: pre-line;
+}
+
+
+#SMRtMg_buttonC:hover {
+    cursor: pointer;
+}
+
+#SMRtMg_h3 {
+    white-space: pre-line;
+}
+
+#SMElmtSnrg_buttonC:hover {
+    cursor: pointer;
+}
+
+#SMElmtSnrg_h3 {
+    white-space: pre-line;
+}
+
+#Raças_buttonC:hover {
+    cursor: pointer;
+}
+
+#Raças_h3 {
+    white-space: pre-line;
+}
+
+#abaClasses_etc_buttonC:hover {
+    cursor:pointer;
+}
+
+#abaClasses_etc_h3 {
+    white-space: pre-line;
+}
+
+
+
+
+
+
+
+
+
+

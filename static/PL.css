@@ -1,0 +1,130 @@
+#cabecalho {
+    height: 120px;
+    width: 1859px;
+    position: absolute;
+    margin-top:-17px;
+    margin-left: -17px;
+    background-color: black;
+    border: solid purple 7px;
+    border-right: none;
+}
+
+#principal {
+    height: 900px;
+    width: 700px;
+    background-color: #202020;
+    position: absolute;
+    margin-left: -10px;
+    margin-top: 117px;
+}
+
+#pericia {
+    height: 900px;
+    width: 400px;
+    background-color: #2f2f2f;
+    position: absolute;
+    margin-left: 690px;
+    margin-top: 117px;
+}
+
+#other {
+    height: 900px;
+    width: 759px;
+    background-color: #202020;
+    position: absolute;
+    margin-left: 1090px;
+    margin-top: 117px;
+}
+
+
+#select {
+    position: absolute;
+    margin-left: 25px;
+    margin-top: 25px;
+    width: 100px;
+    height: 100px;
+}
+
+#Home {
+    position: absolute;
+    margin-left: 0px;
+    margin-top: 25px;
+    height: 80px;
+    width: auto;
+}
+
+.texts {
+    position: absolute; 
+    background: none; 
+    border:none; 
+    border-bottom: 1px solid white;
+    height: 20px; 
+    font-size: 18px; 
+    color: white;
+}
+
+.texts:focus {
+    outline: none;
+    position: absolute; 
+    background: none; 
+    border:none; 
+    border-bottom: 1px solid white;
+    height: 20px; 
+    font-size: 18px; 
+    color: white;
+}
+
+.Laba {
+    color:white;
+    font-family: 'Franklin Gothic Medium';
+    font-size: 25px;
+    position: absolute;
+    margin-top: 30px;
+    margin:20px;    
+}
+
+.Laba:hover {
+    cursor: pointer;
+}
+
+.Laba:has(.aba:checked)  {
+    color:purple;
+    text-decoration: underline;
+}
+
+
+.pericias {
+    cursor: pointer;
+    color: white;
+    width: 1px; 
+}
+
+.pericias:hover {
+    color: purple
+}
+
+
+.atributoP {
+    cursor: pointer;
+    background-color: #2f2f2f;
+    border: none;
+    color: white;
+}
+
+.atributoP:hover {
+    color:darkorchid;
+}
+
+
+
+
+.inputButton {
+    cursor: pointer;
+    background-color: #2f2f2f;
+    border: none;
+    color: white;
+}
+
+.inputButton:hover {
+    color:darkorchid;
+}

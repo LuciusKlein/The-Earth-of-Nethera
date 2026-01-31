@@ -1,0 +1,11 @@
+
+
+Viagem e evento aleatorio
+    chance de evento aleatorio
+    evento aleatorio
+
+economia
+    preços
+    serviços e itens
+    espólios
+

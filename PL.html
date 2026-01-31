@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="static/PL.css">    
+    
+    <title>Nethera</title>
+</head>
+<body style="position: relative;" >
+
+    <div id="cabecalho">
+        <a href="C:\Users\User\OneDrive\Área de Trabalho\rpg maker\index.html">
+            <img src= "static/netheraL.png" id="Home">
+        </a>
+        
+    </div>
+
+    <div id="principal">
+        <button id="select" style="background-image: url('static/icon.png'); background-size: cover;" onclick="selectFile()">
+            <input type="file" style="display: none;" id="files">
+        </button>
+
+        <h1 style="font-family:'Franklin Gothic Medium'; position: absolute; margin-top: 30px; margin-left: 150px; color: white;">Personagem</h1>
+
+        <input type="text" class="texts" style="margin-top: 40px; margin-left: 340px;">
+
+        <input type="text" class="texts" style="margin-top: 78px; margin-left: 275px;">
+
+
+        <h1 style="font-family:'Franklin Gothic Medium'; position: absolute; margin-top: 70px; margin-left: 150px; color: white;">Jogador</h1>
+
+        <img src="static/atributo.jpg" alt="atributos, força, agilidade, intelecto, vigor e presença" style="position: absolute; margin-top: 125px; margin-left: 20px;">
+
+        <input type="text" class="texts" id="agi" style="margin-top: 205px; margin-left: 210px; width: 10px; font-size: 30px; width: 40px; height: 25px; border-bottom: none; font-weight: bolder;" value="1" onchange="changeDef()"> 
+
+        <input type="text" class="texts" id="for" style="margin-top: 325px; margin-left: 60px; width: 10px; font-size: 30px; width: 40px; height: 25px; border-bottom: none; font-weight: bolder;" value="1" maxlength="1"> 
+
+        <input type="text" class="texts" id="int" style="margin-top: 325px; margin-left: 355px; width: 10px; font-size: 30px; width: 40px; height: 25px; border-bottom: none; font-weight: bolder;" value="1" maxlength="1"> 
+
+        <input type="text" class="texts" id="pre" style="margin-top: 470px; margin-left: 115px; width: 10px; font-size: 30px; width: 40px; height: 25px; border-bottom: none; font-weight: bolder;" value="1" onchange="changeDT()"> 
+
+        <input type="text" class="texts" id="vig" style="margin-top: 480px; margin-left: 300px; width: 10px; font-size: 30px; width: 40px; height: 25px; border-bottom: none; font-weight: bolder;" value="1" maxlength="1"> 
+
+        
+
+        <img src="static/stats.jpg" alt="atributos, força, agilidade, intelecto, vigor e presença" style="position: absolute; margin-top: 125px; margin-left: 450px;">
+
+
+        <h2 id="defense" style="color: white; position: absolute; margin-top: 410px; margin-left: 480px; width: 30px;">11</h2>
+
+        <h2 id="defense" style="color: white; position: absolute; margin-top: 290px; margin-left: 460px; width: 30px;">9m/6q</h2>
+
+
+
+
+
+        <img src="static/info.jpg" alt="atributos, força, agilidade, intelecto, vigor e presença" style="position: absolute; margin-top: 600px; margin-left: 10px;">
+
+        <input type="text" class="texts" style="margin-top: 695px; margin-left: 440px;">
+
+        <input type="text" class="texts" style="margin-top: 765px; margin-left: 440px;">
+
+        <input type="text" class="texts" style="margin-top: 830px; margin-left: 440px;">
+
+        <input type="number" id="level" style="position: absolute; margin-top: 660px; margin-left: 75px; width: 30px;" max="20" min="1" value="1" onchange="changePro()">
+        
+        <input type="number" id="xp" style="position: absolute; margin-top: 735px; margin-left: 55px; width: 30px;" max="20" min="0" value="0">
+
+        <h2 id="P/RO" style="color: white; position: absolute; margin-top: 805px; margin-left: 80px; width: 30px;">1</h2>
+
+        <input type="number" style="position: absolute; margin-top: 645px; margin-left: 355px; width: 30px; appearance: textfield;" min="0" max="20">
+
+
+        
+       
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </div>
+
+    <div id="pericia">
+
+        <h2 style="color: white; margin-left: 130px;">PERÍCIAS</h2>
+
+        
+
+        <h6 style="color: white; margin-left: 10px;">PERÍCIA</h6>
+
+        <h6 style="color: white; margin-top: -37px; margin-left: 110px;">DADOS</h6>
+
+        <h6 style="color: white; margin-top: -37px; margin-left: 180px;">BÔNUS</h6>
+
+        <h6 style="color: white; margin-top: -37px; margin-left: 240px;">Treino</h6>
+
+        <h6 style="color: white; margin-top: -37px; margin-left: 300px;">Outros</h6>
+
+
+
+
+
+
+        <h5 class= "pericias" style=" margin-top: -11px; margin-left: 7px;" >Acrobacia+</h5> <h3 style="color: white; position: absolute; margin-left: 105px; margin-top: -42px;">(<button type="button"  class="atributoP" id="atrp1" onclick="changeatr()">AGI</button>)</h3>
+
+
+        <h5 class= "pericias" style=" margin-top: -11px; margin-left: 7px;" >Adestramento*</h5>
+
+        <h5 class= "pericias" style=" margin-top: -11px; margin-left: 7px;" >Artes*</h5>
+
+        <h5 class= "pericias" style=" margin-top: -11px; margin-left: 7px;" >Atletismo</h5>
+
+        <h5 class= "pericias" style=" margin-top: -11px; margin-left: 7px;" >Atualidades</h5>
+
+        <h5 class= "pericias" style=" margin-top: -11px; margin-left: 7px;" >Ciências*</h5>
+
+        <h5 class= "pericias" style=" margin-top: -11px; margin-left: 7px;" >Crime*+</h5>
+
+        <h5 class= "pericias" style=" margin-top: -11px; margin-left: 7px;" >Diplomacia</h5>
+
+        <h5 class= "pericias" style=" margin-top: -11px; margin-left: 7px;" >Enganação</h5>
+
+        <h5 class= "pericias" style=" margin-top: -11px; margin-left: 7px;" >Fortitude</h5>
+
+        <h5 class= "pericias" style=" margin-top: -11px; margin-left: 7px;" >Furtividade+</h5>
+
+        <h5 class= "pericias" style=" margin-top: -11px; margin-left: 7px;" >Iniciativa</h5>
+
+        <h5 class= "pericias" style=" margin-top: -11px; margin-left: 7px;" >Intimidação</h5>
+
+        <h5 class= "pericias" style=" margin-top: -11px; margin-left: 7px;" >Intuição</h5>
+
+        <h5 class= "pericias" style=" margin-top: -11px; margin-left: 7px;" >Investigação</h5>
+
+        <h5 class= "pericias" style=" margin-top: -11px; margin-left: 7px;" >Luta</h5>
+
+        <h5 class= "pericias" style=" margin-top: -11px; margin-left: 7px;" >Medicina</h5>
+
+        <h5 class= "pericias" style=" margin-top: -11px; margin-left: 7px;" >Ocultismo*</h5>
+
+        <h5 class= "pericias" style=" margin-top: -11px; margin-left: 7px;" >Percepção</h5>
+
+        <h5 class= "pericias" style=" margin-top: -11px; margin-left: 7px;" >Pilotagem*</h5>
+
+        <h5 class= "pericias" style=" margin-top: -11px; margin-left: 7px;" >Pontaria</h5>
+
+        <h5 class= "pericias" style=" margin-top: -11px; margin-left: 7px;" >Profissão*</h5>
+
+        <h5 class= "pericias" style=" margin-top: -11px; margin-left: 7px;" >Reflexos</h5>
+
+        <h5 class= "pericias" style=" margin-top: -11px; margin-left: 7px;" >Religião*</h5>
+
+        <h5 class= "pericias" style=" margin-top: -11px; margin-left: 7px;" >Sobrevivência</h5>
+
+        <h5 class= "pericias" style=" margin-top: -11px; margin-left: 7px;" >Tática*</h5>
+
+        <h5 class= "pericias" style=" margin-top: -11px; margin-left: 7px;" >Tecnologia*</h5>
+
+        <h5 class= "pericias" style=" margin-top: -11px; margin-left: 7px;" >Vontade</h5>
+
+        
+        <h6 style="color: white; margin-top: 35px; margin-left: 15px;">+ penalidade de carga         * somente treinada</h6>                    
+
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div id="other">
+        
+        
+        
+
+        <label  class="Laba" style="margin-left: 40px;">     <input style="display: none;" type="radio" name="abas" class="aba" onclick="combate()"> Combate        </label>
+        <label  class="Laba" style="margin-left: 190px;">    <input style="display: none;" type="radio" name="abas" class="aba" onclick="habilidade()"> Habilidade     </label>
+        <label  class="Laba" style="margin-left: 350px;">    <input style="display: none;" type="radio" name="abas" class="aba" onclick="magia()"> Magia          </label>
+        <label  class="Laba" style="margin-left: 470px;">    <input style="display: none;" type="radio" name="abas" class="aba" onclick="inventario()"> Inventário     </label>
+        <label  class="Laba" style="margin-left: 640px;">    <input style="display: none;" type="radio" name="abas" class="aba" onclick="perfil()"> Perfil         </label>
+        
+        
+
+    </div>
+
+
+    
+    <script src="static/PL.js"></script>
+    <script src="static/homebrews.js"></script>
+</body>
+</html>
