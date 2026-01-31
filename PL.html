@@ -32,15 +32,15 @@
 
         <img src="static/atributo.jpg" alt="atributos, força, agilidade, intelecto, vigor e presença" style="position: absolute; margin-top: 125px; margin-left: 20px;">
 
-        <input type="text" class="texts" id="agi" style="margin-top: 205px; margin-left: 210px; width: 10px; font-size: 30px; width: 40px; height: 25px; border-bottom: none; font-weight: bolder;" value="1" onchange="changeDef()"> 
+        <input type="number" class="texts" id="agi" style="margin-top: 205px; margin-left: 210px; width: 10px; font-size: 30px; width: 40px; height: 25px; border-bottom: none; font-weight: bolder;" value="1" onchange="changeDef()"> 
 
-        <input type="text" class="texts" id="for" style="margin-top: 325px; margin-left: 60px; width: 10px; font-size: 30px; width: 40px; height: 25px; border-bottom: none; font-weight: bolder;" value="1" maxlength="1"> 
+        <input type="number" class="texts" id="for" style="margin-top: 325px; margin-left: 60px; width: 10px; font-size: 30px; width: 40px; height: 25px; border-bottom: none; font-weight: bolder;" value="1" maxlength="1"> 
 
-        <input type="text" class="texts" id="int" style="margin-top: 325px; margin-left: 355px; width: 10px; font-size: 30px; width: 40px; height: 25px; border-bottom: none; font-weight: bolder;" value="1" maxlength="1"> 
+        <input type="number" class="texts" id="int" style="margin-top: 325px; margin-left: 355px; width: 10px; font-size: 30px; width: 40px; height: 25px; border-bottom: none; font-weight: bolder;" value="1" maxlength="1"> 
 
-        <input type="text" class="texts" id="pre" style="margin-top: 470px; margin-left: 115px; width: 10px; font-size: 30px; width: 40px; height: 25px; border-bottom: none; font-weight: bolder;" value="1" onchange="changeDT()"> 
+        <input type="number" class="texts" id="pre" style="margin-top: 470px; margin-left: 115px; width: 10px; font-size: 30px; width: 40px; height: 25px; border-bottom: none; font-weight: bolder;" value="1" onchange="changeDT(); changePE();"> 
 
-        <input type="text" class="texts" id="vig" style="margin-top: 480px; margin-left: 300px; width: 10px; font-size: 30px; width: 40px; height: 25px; border-bottom: none; font-weight: bolder;" value="1" onchange="changeHP()"> 
+        <input type="number" class="texts" id="vig" style="margin-top: 480px; margin-left: 300px; width: 10px; font-size: 30px; width: 40px; height: 25px; border-bottom: none; font-weight: bolder;" value="1" onchange="changeHP()"> 
 
         
 
@@ -53,6 +53,10 @@
 
         <input type="text" class="texts" value = "9" id="hp" style="margin-top: 170px; margin-left: 452px; width: 100px;  border: none; text-align: center;">
 
+        <input type="text" class="texts" value = "2" id="pe" style="margin-top: 170px; margin-left: 585px; width: 100px;  border: none; text-align: center;">
+
+        <input type="text" class="texts" value = "1" id="pm" style="margin-top: 300px; margin-left: 585px; width: 100px;  border: none; text-align: center;">
+
 
 
 
@@ -63,9 +67,9 @@
 
         <input type="text" class="texts" style="margin-top: 765px; margin-left: 440px;">
 
-        <input type="text" class="texts" style="margin-top: 830px; margin-left: 440px;">
+        <input type="text" id="prfoc"class="texts" style="margin-top: 830px; margin-left: 440px;">
 
-        <input type="number" id="level" style="position: absolute; margin-top: 660px; margin-left: 75px; width: 30px;" max="20" min="1" value="1" onchange="changePro(); changeHP()">
+        <input type="number" id="level" style="position: absolute; margin-top: 660px; margin-left: 75px; width: 30px;" max="20" min="1" value="1" onchange="changePro(); changeHP(); changePE(); changePM();">
 
         
         

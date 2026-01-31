@@ -24,7 +24,10 @@ function changeDef() {
     const def = document.getElementById("defense")
     const agi = document.getElementById("agi")
 
-    def.textContent = (1 + agi.value)
+    if (agi.value === "") {
+        agi.value = 0   
+    }
+    def.textContent = (10 + parseInt(agi.value))
 }
 
 function combate() {
@@ -439,6 +442,7 @@ function perfil() {
             let change = document.getElementById("clss")
 
             change.textContent = "Arcanista"
+            profci()
             destroy.remove()
         }
 
@@ -459,6 +463,7 @@ function perfil() {
             let change = document.getElementById("clss")
 
             change.textContent = "Versado"
+            profci()
             destroy.remove()
         }
 
@@ -477,6 +482,7 @@ function perfil() {
             let change = document.getElementById("clss")
 
             change.textContent = "Batalhador"
+            profci()
             destroy.remove()
         }
 
@@ -1049,7 +1055,63 @@ function changeHP() {
         const vigval = parseInt(vig.value, 10) 
 
         if (classe.textContent === "Classe") {
-            hp.value = ((2 + vigval) * proval) + 8 + vigval
+            hp.value = ((1 + vigval) * proval) + 8 + vigval
+        }
+        
+        if (classe.textContent === "Arcanista") {
+            hp.value = ((2 + vigval) * proval) + 12 + vigval
+        } 
+
+        if (classe.textContent === "Versado") {
+            hp.value = ((3 + vigval) * proval) + 16 + vigval
+        } 
+
+        if (classe.textContent === "Batalhador") {
+            hp.value = ((4 + vigval) * proval) + 20 + vigval
+        } 
+    }
+}
+
+function changePE() {
+
+        console.log("batata")
+        let pre = document.getElementById("pre")
+        let pro = document.getElementById("P/RO")
+        let pe = document.getElementById("pe")
+
+        const proval = parseInt(pro.textContent, 10) -1
+        const preval = parseInt(pre.value, 10) 
+
+        
+        pe.value = ((3 + preval) * proval) + 3 + preval
+
+    }
+
+
+    function changePM() {
+    if (document.getElementById("clss")) {
+
+        let classe = document.getElementById("clss")
+        let pro = document.getElementById("P/RO")
+        let pm = document.getElementById("pm")
+
+        const proval = parseInt(pro.textContent, 10) -1
+        const vigval = parseInt(vig.value, 10) 
+
+        if (classe.textContent === "Classe") {
+            pm.value = (1 * proval) + 1 
+        }
+        
+        if (classe.textContent === "Arcanista") {
+            pm.value = (4 * proval) + 4 
+        } 
+
+        if (classe.textContent === "Versado") {
+            pm.value = (3 * proval) + 3 
+        } 
+
+        if (classe.textContent === "Batalhador") {
+            pm.value = (2 * proval) + 2 
         } 
     }
 }
@@ -1063,16 +1125,44 @@ function changeHP() {
 
 
 
-
 function changeDT() {
-    let dt = document.getElementById("DTrtl")
-    let pre = document.getElementById("pre")
-    let pro = document.getElementById("level")
+
+    if (document.getElementById("DTrtl")) {
+        let dt = document.getElementById("DTrtl")
+        let pre = document.getElementById("pre")
+        let pro = document.getElementById("level")
 
 
-
-
-    dt.value = 10 + parseInt(pre.value, 10) + parseInt(pro.value, 10)
+        dt.value = 10 + parseInt(pre.value, 10) + parseInt(pro.value, 10)
+    }
     
+    
+
+}
+
+
+function profci() {
+    changeHP()
+    changePE()
+    changePM()
+
+    let classe = document.getElementById("clss")
+    let prfoc = document.getElementById("prfoc")
+
+        if (classe.textContent === "Classe") {
+            prfoc.value = "Armas Simples"
+        }
+        
+        if (classe.textContent === "Arcanista") {
+            prfoc.value = "Armas Simples"
+        } 
+
+        if (classe.textContent === "Versado") {
+            prfoc.value = "Armas Simples e Proteções Simples"
+        } 
+
+        if (classe.textContent === "Batalhador") {
+            prfoc.value = "Armas Simples, Táticas e Proteções Simples"
+        } 
 
 }
